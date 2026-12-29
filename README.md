@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # RHU San Isidro Pregnancy Healthcare Booking & Admin Portal
 
 **ITE 315 | FastAPI + MySQL + React**
@@ -37,3 +38,7 @@ The architecture adopts FastAPI for the REST service and MySQL for persistence. 
 ## Academic and privacy notes
 
 The included seed data is synthetic and generic. Use only fictional records for demonstrations. Do not commit patient data, real backups, API keys, database passwords, or `.env` files. The backup/restore API contains sensitive personal records and must only be exercised against a disposable local test database during class evaluation. This starter is not represented as a production medical-record system; production use needs privacy review, HTTPS, backups, monitoring, hardened deployment, and operational controls.
+=======
+# ite315-rhu-san-isidro-booking
+name-jeshel ann d. rivas
+>>>>>>> 34152ecbfce633f7cc6de51898d999f7de59cc31
