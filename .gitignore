@@ -1,0 +1,14 @@
+# Python environments and caches
+.venv/
+api/.venv/
+__pycache__/
+*.py[cod]
+
+# Local environment variables
+.env
+api/.env
+frontend/.env
+
+# Frontend build artifacts
+frontend/node_modules/
+frontend/dist/
